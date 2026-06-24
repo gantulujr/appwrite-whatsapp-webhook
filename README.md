@@ -1,1 +1,3 @@
-# appwrite-whatsapp-webhook
+# WhatsApp Appwrite Webhook
+
+Webhook WhatsApp Business Cloud API menggunakan Appwrite Functions.
